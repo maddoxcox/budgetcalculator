@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>50 / 30 / 20 Budget Calculator</title>
+  <link rel="stylesheet" href="budget.css" />
+</head>
+<body>
+  <main class="container">
+    <h1 class="title">50 / 30 / 20</h1>
+    <p class="subtitle">Budget Calculator</p>
+
+    <section class="input-section">
+      <label for="income" class="label">Monthly Income (after tax)</label>
+      <div class="input-row">
+        <span class="dollar-sign">$</span>
+        <input
+          type="number"
+          id="income"
+          class="input"
+          placeholder="0.00"
+          min="0"
+          step="0.01"
+        />
+      </div>
+      <button id="calculate-btn" class="calculate-btn" type="button">Calculate</button>
+    </section>
+
+    <section id="results" class="results-section hidden">
+      <div class="result-card needs-card">
+        <p class="result-percent">50%</p>
+        <p class="result-label">Needs</p>
+        <p class="result-amount" id="needs-amount">$0.00</p>
+        <p class="result-hint">Rent, groceries, utilities, insurance</p>
+      </div>
+
+      <div class="result-card wants-card">
+        <p class="result-percent">30%</p>
+        <p class="result-label">Wants</p>
+        <p class="result-amount" id="wants-amount">$0.00</p>
+        <p class="result-hint">Dining out, entertainment, hobbies</p>
+      </div>
+
+      <div class="result-card savings-card">
+        <p class="result-percent">20%</p>
+        <p class="result-label">Savings</p>
+        <p class="result-amount" id="savings-amount">$0.00</p>
+        <p class="result-hint">Emergency fund, investments, debt</p>
+      </div>
+
+      <button id="reset-btn" class="reset-btn" type="button">Reset</button>
+    </section>
+  </main>
+
+  <script src="budget.js"></script>
+</body>
+</html>
